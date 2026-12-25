@@ -1,0 +1,17 @@
+[package]
+name = "gcode-stats"
+description = "Fast G-code statistics: filament, time, pauses and toolchanges, per layer, per tool and at any byte of the file"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT"
+repository = "https://github.com/Hellsparks/Rust-Gcode-Stats"
+readme = "README.md"
+keywords = ["gcode", "3d-printing", "filament", "klipper", "progress"]
+categories = ["parser-implementations"]
+
+# Its own workspace, also when checked out inside another one.
+[workspace]
+
+[dependencies]
+serde = { version = "1", features = ["derive"], optional = true }
